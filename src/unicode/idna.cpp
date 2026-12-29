@@ -327,7 +327,7 @@ std::optional<std::u32string> punycode_decode(std::string_view encoded)
         if (n < 0x80 || n > 0x10FFFF || (n >= 0xD800 && n <= 0xDFFF)) {
             return std::nullopt;    // basic code points are never encoded
         }
-        out.insert(out.begin() + i, static_cast<char32_t>(n));
+        out.insert(out.begin() + static_cast<std::u32string::difference_type>(i), static_cast<char32_t>(n));
         ++i;
     }
     return out;
