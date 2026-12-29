@@ -4,6 +4,13 @@ All notable changes to json-schema-cpp are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [semantic versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-29
+
+### Fixed
+- Sign-conversion warnings when building for 32-bit targets with Clang, such as
+  WebAssembly with Emscripten. nlohmann_json's headers are now treated as system headers
+  in this project's own targets, so they no longer raise warnings at its warning level.
+
 ## [1.0.0] - 2026-11-19
 
 The first release: a complete JSON Schema 2020-12 validator for nlohmann::json.
@@ -51,4 +58,5 @@ The first release: a complete JSON Schema 2020-12 validator for nlohmann::json.
   run time through `jsonschema::version()` and `json-schema-cpp --version`.
 - A reproducible release tarball that includes the test suite, with SHA-256 checksums.
 
+[1.0.1]: https://github.com/rpatters1/json-schema-cpp/releases/tag/v1.0.1
 [1.0.0]: https://github.com/rpatters1/json-schema-cpp/releases/tag/v1.0.0

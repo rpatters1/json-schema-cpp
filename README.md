@@ -2,7 +2,7 @@
 
 A complete JSON Schema **2020-12** validator for [nlohmann::json](https://github.com/nlohmann/json).
 
-> **Version 1.0.0.**
+> **Version 1.0.1.**
 > - Every 2020-12 keyword, including `unevaluated*` and `$dynamicRef`. The whole
 >   required JSON-Schema-Test-Suite passes, and the optional suite passes apart from
 >   bignum and cross-draft cases.
@@ -73,7 +73,7 @@ c++ -std=c++20 app.cpp $(pkg-config --cflags --libs jsonschema)
 ```cmake
 include(FetchContent)
 FetchContent_Declare(jsonschema
-    URL https://github.com/rpatters1/json-schema-cpp/releases/download/v1.0.0/json-schema-cpp-1.0.0.tar.gz
+    URL https://github.com/rpatters1/json-schema-cpp/releases/download/v1.0.1/json-schema-cpp-1.0.1.tar.gz
     URL_HASH SHA256=<from SHA256SUMS>)
 FetchContent_MakeAvailable(jsonschema)
 target_link_libraries(app PRIVATE jsonschema::jsonschema)
